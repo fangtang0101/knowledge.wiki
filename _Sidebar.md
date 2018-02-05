@@ -1,6 +1,6 @@
 ## web Guide
 * [常用指令系类]
-    * [git指令](https://github.com/fangtang0101/knowledge/wiki)
+    * [git指令](https://github.com/fangtang0101/knowledge/wiki/series_git)
     * [vue常用指令](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [源码研读 系类](https://github.com/fangtang0101/knowledge/wiki)
 * [追根溯源 系类](http://onevcat.github.io/Kingfisher/)
