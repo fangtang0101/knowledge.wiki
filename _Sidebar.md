@@ -2,7 +2,7 @@
 * [常用指令系类]
     * [git指令](https://github.com/fangtang0101/knowledge/wiki/series_git)
     * [vue常用指令](https://github.com/onevcat/Kingfisher/wiki/series_vue)
-* [源码研读 系类](https://github.com/fangtang0101/knowledge/wiki)
+* [源码研读 系类]
     * [vue](https://github.com/fangtang0101/knowledge/wiki/series_git)
     * [elementUI](https://github.com/fangtang0101/knowledge/wiki/series_git)
 * [git指令](https://github.com/fangtang0101/knowledge/wiki/series_git)
