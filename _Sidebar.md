@@ -1,10 +1,14 @@
-## iOS Started
-* [常用指令系类]
-    * [git指令](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [vue常用指令](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
 ## web Guide
+* [常用指令系类]
+    * [git指令](https://github.com/fangtang0101/knowledge/wiki)
+    * [vue常用指令](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [源码研读 系类](https://github.com/fangtang0101/knowledge/wiki)
+* [追根溯源 系类](http://onevcat.github.io/Kingfisher/)
+* [官方文档 系类](http://onevcat.github.io/Kingfisher/)
+* [前端博客 系类](http://onevcat.github.io/Kingfisher/)
+* [学习DEMO 系类](http://onevcat.github.io/Kingfisher/)
+
+## iOS Started
 
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
