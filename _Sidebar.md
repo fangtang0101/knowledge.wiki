@@ -9,7 +9,7 @@
 * [追根溯源 系类](https://github.com/fangtang0101/knowledge/wiki/find_origins)
 * [官方文档 系类](https://github.com/fangtang0101/knowledge/wiki/document_study)
 * [前端博客 系类](https://github.com/fangtang0101/knowledge/wiki/blog)
-* [学习DEMO 系类]
+* [学习DEMO 系类](https://github.com/fangtang0101/knowledge/wiki/demo)
 
 ## iOS Started
 
