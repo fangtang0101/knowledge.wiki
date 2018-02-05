@@ -7,7 +7,7 @@
     * [elementUI](https://github.com/fangtang0101/knowledge/wiki/series_git)
 * [git指令](https://github.com/fangtang0101/knowledge/wiki/series_git)
 * [追根溯源 系类](https://github.com/fangtang0101/knowledge/wiki/find_origins)
-* [官方文档 系类](http://onevcat.github.io/Kingfisher/)
+* [官方文档 系类](https://github.com/fangtang0101/knowledge/wiki/document_study)
 * [前端博客 系类](http://onevcat.github.io/Kingfisher/)
 * [学习DEMO 系类](http://onevcat.github.io/Kingfisher/)
 
